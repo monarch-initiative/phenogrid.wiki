@@ -52,3 +52,43 @@ Extra documentation on JSHashtable can be found here: http://www.timdown.co.uk/j
 `[ID],[label]`
 
 **expandedHash** - Used in the expand genotype functionality
+
+## Phenogrid Hashtable Functions
+
+**_setAxisValues** - Depending on Axis status, will set xAxis/yAxis with either phenotypeListHash or modelListHash
+
+**_returnID** - Returns the position of an object based on the hashtable and position on axis sent
+
+**_mergeHashEntries** - Returns a merged array of the results of an hashtables.entries() array
+
+**_getSortedIDList** - Returns a sorted array of IDs from an hashtable based off hashtable length.  If first value has a position of 7, it will count the first value in the new array as starting at 7
+
+**_getSortedIDListStrict** - Returns a sorted array of IDs from an hashtable based off hashtable length.  If first value has a position of 7, it will count the first value in the new array as starting at 0
+
+**_updatePhenoPos** - Updates the position of a phenotype based on the passed ranking
+
+**_setYPosHash** - Sets the ypos value for yAxis based on value passed to
+
+**_updateSortVals** - Sets the count and sum values used for sorting phenotypeListHash
+
+**_getCellData** - Returns the value from modelDataHash based on a specific point
+
+**_getAxisData** - Returns the value from either xAxis/yAxis depending on what one is storing the key
+
+**_getIDType** - Returns the type based on the key passed and what hashtable is storing it
+
+**_filterHashTables** - Loads filteredModelData array based on what filteredXAxis/filteredYAxis contain and match on within modelDataHash
+
+**_filterListHash** - Returns a filtered Hashtable based on hashtable passed to and within the start and end point provided
+
+**_sortPhenotypeHash** - Sorts the phenotypeListHash based on selectedSort and the sort values attached to phenotypeListHash values
+
+**_getMatchingModels** - Returns a full row or column of modelData values based on where one ID matches in modelDataHash
+
+**_getHPO** - Loads HPO relationship information either from cache or API Call
+
+**_loadData** - Initialization of majority of the hashtables
+
+**_finishLoad/_finishOverviewLoad** - Loads the modelListHash
+
+**_loadDataForModel** - Loads modelDataHash and phenotypeListHash
