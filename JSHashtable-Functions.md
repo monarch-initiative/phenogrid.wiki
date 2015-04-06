@@ -27,9 +27,15 @@ Extra documentation on JSHashtable can be found here: http://www.timdown.co.uk/j
 
 **phenotypeListHash** - Used for stored phenotypes on one of the axis.  Key is the ID
 
+`[ID],[IC,count,label,pos,sum]`
+
 **modelListHash** - Used for stored models on one of the axis.  Key is the ID
 
+`[ID],[label,pos,rank,score,species,taxon,type]`
+
 **modelDataHash** - Used for stored matches on the grid.  Key is the IDs of the matching phenotype and model
+
+`[xID,yID],[b_IC,b_id,b_label,subsumer_IC,subsumer_id,subsumer_label,[value[0],value[1],value[2],value[3]]`
 
 
 **xAxis/yAxis** - phenotypeListHash or modelListHash after being mapped to an axis
@@ -39,7 +45,10 @@ Extra documentation on JSHashtable can be found here: http://www.timdown.co.uk/j
 
 **hpoCacheHash** - Used to store all loaded hpo relations for HPO expansion
 
+`[ID],[active,edges[[obj,pred,sub]]]`
+
 **hpoCacheLabels** - Used to store all loaded hpo labels for HPO expansion
 
+`[ID],[label]`
 
 **expandedHash** - Used in the expand genotype functionality
