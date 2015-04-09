@@ -53,6 +53,8 @@ Extra documentation on JSHashtable can be found here: http://www.timdown.co.uk/j
 
 **expandedHash** - Used in the expand genotype functionality
 
+`[ID],[{expanded:,genoTypes:}]`
+
 ## Phenogrid Hashtable Functions
 
 **_setAxisValues** - Depending on Axis status, will set xAxis/yAxis with either phenotypeListHash or modelListHash
