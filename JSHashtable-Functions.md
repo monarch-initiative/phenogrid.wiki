@@ -53,7 +53,7 @@ Extra documentation on JSHashtable can be found here: http://www.timdown.co.uk/j
 
 **expandedHash** - Used in the expand genotype functionality
 
-`[ID],[{expanded:,genoTypes:}]`
+`[ID],[expanded, genoTypes]`
 
 ## Phenogrid Hashtable Functions
 
