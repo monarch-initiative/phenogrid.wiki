@@ -1,5 +1,11 @@
 Phenogrid uses hashtables for multiple collections of data.  However javascript does not have native hashtable functionality, so the library JSHashtable is used.
 
+## Why
+
+In the original build of Phenogrid, in order to select a individual match or a row/column, you would need to iterate through all matches stored in the filteredModelData array.  This could sometimes mean going through 900 entries to just find 1-30 matches.  Instead by using the unique ID of the phenotype/model as the key, it allows us to get a direct match on an instant.  
+
+Javascript does allow for associative arrays but does not when the key is an object.  So with the modelDataHash structure, which uses an object made up of both IDs as x/y coordinates, you use the ID of both the phenotype and model as the key.  For phenotypes and models, you use the ID as a key.  At this point the axis could just use an associative array, but for future implementation, when you have variants that share the same ID, you will need a second primary key value, such as an variant number, to separate the two
+
 ## Basic Library Documentation
 
 The following are the JSHashtable functions used by Phenogrid.
