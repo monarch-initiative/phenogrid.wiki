@@ -46,7 +46,7 @@ Extra documentation on JSHashtable can be found here: http://www.timdown.co.uk/j
 
 **xAxis/yAxis** - phenotypeListHash or modelListHash after being mapped to an axis
 
-**filteredXAxis/filteredYAxis** - xAxis/yAxis after being filtered for what is displayed
+**filteredXAxis/filteredYAxis** - xAxis/yAxis after being filtered for what is displayed.  The filter is based off a start and end point related to the 'pos' value.  So if you want to have the 10th-40th items displayed, it will store everything from xAxis with pos => 10 & pos < 40 into filteredXAxis
 
 
 **hpoCacheHash** - Used to store all loaded hpo relations for HPO expansion
