@@ -18,5 +18,5 @@ This particular piece of refactoring is a work in progress
 
 ## cellDataHash 
 
-A [[[[JSHashtable Functions| hashtable ]] containing data for all of the cells in the phenogrid. 
+A [hashtable][JSHashtable Functions] containing data for all of the cells in the phenogrid. 
 
