@@ -39,12 +39,12 @@ Extra documentation on JSHashtable can be found here: http://www.timdown.co.uk/j
 
 `[ID],[label,pos,rank,score,species,taxon,type]`
 
-**modelDataHash** - Used for stored matches on the grid.  Key is the IDs of the matching phenotype and model
+**cellDataHash** - Used for storing the data for the individual cells on the grid.  Key is the IDs of the matching phenotype and model
 
 `[xID,yID],[b_IC,b_id,b_label,subsumer_IC,subsumer_id,subsumer_label,[value[0],value[1],value[2],value[3]]`
 
 
-**xAxis/yAxis** - phenotypeListHash or modelListHash after being mapped to an axis
+**xAxis/yAxis** - phenotypeListHash or modelListHash after being mapped to an axis (now contained in axisGroup)
 
 **filteredXAxis/filteredYAxis** - xAxis/yAxis after being filtered for what is displayed.  The filter is based off a start and end point related to the 'pos' value.  So if you want to have the 10th-40th items displayed, it will store everything from xAxis with pos => 10 & pos < 40 into filteredXAxis
 
@@ -79,7 +79,7 @@ Extra documentation on JSHashtable can be found here: http://www.timdown.co.uk/j
 
 **_updateSortVals** - Sets the count and sum values used for sorting phenotypeListHash
 
-**_getCellData** - Returns the value from modelDataHash based on a specific point
+**_getCellData** - Returns the value from cellDataHash based on a specific point
 
 **_getAxisData** - Returns the value from either xAxis/yAxis depending on what one is storing the key
 
@@ -91,7 +91,7 @@ Extra documentation on JSHashtable can be found here: http://www.timdown.co.uk/j
 
 **_sortPhenotypeHash** - Sorts the phenotypeListHash based on selectedSort and the sort values attached to phenotypeListHash values
 
-**_getMatchingModels** - Returns a full row or column of modelData values based on where one ID matches in modelDataHash
+**_getMatchingModels** - Returns a full row or column of modelData values based on where one ID matches in cellDataHash
 
 **_getHPO** - Loads HPO relationship information either from cache or API Call
 
