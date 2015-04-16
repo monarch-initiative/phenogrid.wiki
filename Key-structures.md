@@ -14,7 +14,7 @@ The Phenogrid has two axes that are rendered with labels, scores, etc., and asso
 
 When data is loaded into Phenogrid, the _createAxisRenderingGroup()_ call creates two objects - the sourceAxis and the targetAxis. These are assigned to the variables _self.state.xAxisRender_ and _self.state.yAxisRender_ for x and y axes, respectively, and can be switched as needed to reorient. 
 
-This particular piece of refactoring is a work in progress
+This particular piece of refactoring is a work in progress.
 
 ## cellDataHash 
 
