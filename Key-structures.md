@@ -18,5 +18,5 @@ This particular piece of refactoring is a work in progress
 
 ## cellDataHash 
 
-A <A HREF="./JSHashtable-Functions">hashtable</a>containing data for all of the cells in the phenogrid. 
+A <A HREF="./JSHashtable-Functions">hashtable</a> containing data for all of the cells in the phenogrid. 
 
