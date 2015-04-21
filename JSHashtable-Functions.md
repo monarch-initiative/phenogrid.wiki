@@ -57,9 +57,9 @@ Extra documentation on JSHashtable can be found here: http://www.timdown.co.uk/j
 
 `[ID],[label]`
 
-**expandedHash** - Used in the expand genotype functionality
+**expandedHash** - Used to cache expanded targets
 
-`[ID],[expanded, genoTypes]`
+`[ID],[expanded, targets]`
 
 ## Phenogrid Hashtable Functions
 
