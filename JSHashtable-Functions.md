@@ -33,7 +33,7 @@ Extra documentation on JSHashtable can be found here: http://www.timdown.co.uk/j
 
 **phenotypeListHash** - Used for stored phenotypes on one of the axis.  Key is the ID
 
-`[ID],[IC,count,label,pos,sum, type]`
+`[ID],[IC,count,label,pos,sum,type]`
 
 **modelListHash** - Used for stored models on one of the axis.  Key is the ID
 
