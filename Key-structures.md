@@ -20,7 +20,7 @@ This particular piece of refactoring is a work in progress.
 
  
 ## Data Management
-There are two primary object classes that are responsible for managing data within Phenogrid: DataLoader and DataManager.
+There are two primary object classes that are responsible for managing data within Phenogrid: **DataLoader **and **DataManager**.
 
 **DataLoader (DL)**
 Is responsible for performing all fetching of data from external servers, and the transformation process to internal structures (i.e., associative array objects).
@@ -29,15 +29,15 @@ Is responsible for performing all fetching of data from external servers, and th
 Data from the DataLoader is injected into the DataManager and this object manages all interaction with the data.   It can request to the DL to provide a refreshed copy of the data. 
 
 **Internal Data Structures**
-There are three (3) main data structures used within Phenogrid: source, target and cellData
+There are three (3) main data structures used within Phenogrid: **source**, **target** and **cellData**
 
 **source **- contains all sources (i.e, phenotypes)
-id: sourceID_a
-label: curr_row.a.label, 
-IC: parseFloat(curr_row.a.IC), 
-count: count, 
-sum: sum, 
-type: 
+`id: sourceID_a`
+`label: curr_row.a.label, `
+`IC: parseFloat(curr_row.a.IC), `
+`count: count, `
+`sum: sum, `
+`type: `
 
 **target** - contains all target data (i.e., disease, gene, genotypes)
 {id:targetID,
