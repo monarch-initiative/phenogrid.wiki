@@ -18,5 +18,53 @@ This particular piece of refactoring is a work in progress.
 
 ## cellDataHash 
 
-A <A HREF="./JSHashtable-Functions">hashtable</a> containing data for all of the cells in the phenogrid. 
+ 
+## Data Management
+There are two primary object classes that are responsible for managing data within Phenogrid: DataLoader and DataManager.
 
+**DataLoader (DL)**
+Is responsible for performing all fetching of data from external servers, and the transformation process to internal structures (i.e., associative array objects).
+
+**DataManager (DM)**
+Data from the DataLoader is injected into the DataManager and this object manages all interaction with the data.   It can request to the DL to provide a refreshed copy of the data. 
+
+**Internal Data Structures**
+There are three (3) main data structures used within Phenogrid: source, target and cellData
+
+**source **- contains all sources (i.e, phenotypes)
+id: sourceID_a
+label: curr_row.a.label, 
+IC: parseFloat(curr_row.a.IC), 
+count: count, 
+sum: sum, 
+type: 
+
+**target** - contains all target data (i.e., disease, gene, genotypes)
+{id:targetID,
+label: item.label,
+species: item.taxon.label,
+taxon: item.taxon.id,
+type: type,
+score: item.score.score}
+
+**cellData **- contains the transformed owlsims comparison data
+source_id:
+target_id:
+value: (lcs),
+a_IC:
+a_label:
+subsumer_label:,
+subsumer_id:,  
+subsumer_IC: ,
+b_label: 
+b_id:,
+b_IC: 
+species:,
+type: ‘cell’
+
+matrix - contains the matching point for source target; this is built dynamically before rendering
+source_id:
+target_id:
+xpos:
+ypos:
+species:
