@@ -32,12 +32,13 @@ Data from the DataLoader is injected into the DataManager and this object manage
 There are three (3) main data structures used within Phenogrid: **source**, **target** and **cellData**
 
 **source **- contains all sources (i.e, phenotypes)
-`id: sourceID_a`
-`label: curr_row.a.label, `
-`IC: parseFloat(curr_row.a.IC), `
-`count: count, `
-`sum: sum, `
-`type: `
+
+`{id: sourceID_a
+label: curr_row.a.label, 
+IC: parseFloat(curr_row.a.IC), 
+count: count, 
+sum: sum,
+type:}`
 
 **target** - contains all target data (i.e., disease, gene, genotypes)
 {id:targetID,
