@@ -2,7 +2,7 @@
 
 This document will describe some key structures in the Phenogrid code, hopefully providing guidance and context for anyone who wants to get involved in the coding.
 
-[see Overview High-level Diagram](https://drive.google.com/file/d/0B2EVX6Q4ooenMHNEYzZXZGVCanc/view?usp=sharing)
+[_see Overview Component Diagram_](https://drive.google.com/file/d/0B2EVX6Q4ooenMHNEYzZXZGVCanc/view?usp=sharing)
 
 ## Key Concepts
 
