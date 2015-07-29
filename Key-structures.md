@@ -15,9 +15,6 @@ The Phenogrid has two axes that are rendered with labels, scores, etc., and asso
 When data is loaded into Phenogrid, the _createAxisRenderingGroup()_ call creates two objects - the sourceAxis and the targetAxis. These are assigned to the variables _self.state.xAxisRender_ and _self.state.yAxisRender_ for x and y axes, respectively, and can be switched as needed to reorient. 
 
 This particular piece of refactoring is a work in progress.
-
-## cellDataHash 
-
  
 ## Data Management
 There are two primary object classes that are responsible for managing data within Phenogrid: **DataLoader **and **DataManager**.
@@ -49,3 +46,5 @@ There are three (3) main data structures used within Phenogrid: **source**, **ta
 
    _accessing data:_ `var o = cellData[‘Mus musculus’][‘HP_23948’][‘MGI_006446’]`
 
+
+![Phenogrid High-level Diagram](https://drive.google.com/file/d/0B2EVX6Q4ooenMHNEYzZXZGVCanc/view?usp=sharing)
