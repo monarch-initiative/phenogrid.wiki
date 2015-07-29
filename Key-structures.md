@@ -31,41 +31,14 @@ Data from the DataLoader is injected into the DataManager and this object manage
 **Internal Data Structures**
 There are three (3) main data structures used within Phenogrid: **source**, **target** and **cellData**
 
-**source **- contains all sources (i.e, phenotypes)
+* _**source**_ - contains all sources (i.e, phenotypes)
+ `{id:, label:, IC:, count:, sum:, type:}`
 
-`{id: sourceID_a
-label: curr_row.a.label, 
-IC: parseFloat(curr_row.a.IC), 
-count: count, 
-sum: sum,
-type:}`
+* _**target**_ - contains all target data (i.e., disease, gene, genotypes)
+ `{id:, label:, species:, taxon:, type:, score:}`
 
-**target** - contains all target data (i.e., disease, gene, genotypes)
-{id:targetID,
-label: item.label,
-species: item.taxon.label,
-taxon: item.taxon.id,
-type: type,
-score: item.score.score}
+* _**cellData**_- contains the transformed owlsims comparison data
+ `{source_id:,target_id:,value: (lcs), a_IC:,a_label:,subsumer_label:,subsumer_id:,subsumer_IC:,b_label:,b_id:,b_IC:, species:,type: ‘cell’}`
 
-**cellData **- contains the transformed owlsims comparison data
-source_id:
-target_id:
-value: (lcs),
-a_IC:
-a_label:
-subsumer_label:,
-subsumer_id:,  
-subsumer_IC: ,
-b_label: 
-b_id:,
-b_IC: 
-species:,
-type: ‘cell’
-
-matrix - contains the matching point for source target; this is built dynamically before rendering
-source_id:
-target_id:
-xpos:
-ypos:
-species:
+* _**matrix**_- contains the matching point for source target; this is built dynamically before rendering
+ `{source_id:,target_id:,xpos:,ypos:,species:}`
