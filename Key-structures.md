@@ -6,7 +6,7 @@ This document will describe some key structures in the Phenogrid code, hopefully
 
 ## Key Concepts
 
-Removing specific mentions of Phenotypes and Genotypes is a key goal of ongoing phenogrid refactoring. Eventually, all references to phenotypes and genotypes will be replaced with source and target, respectively:
+Removing specific mentions of Phenotypes and Genotypes is a key goal of ongoing phenogrid refactoring. Eventually, all references to phenotypes and genotypes will be replaced with source and target, respectively (_see Data Management_):
 * source - those items that are input to the comparisons displayed in Phenogrid
 * target - those things that we are comparing against. 
 
@@ -19,12 +19,12 @@ When data is loaded into Phenogrid, the _createAxisRenderingGroup()_ call create
 This particular piece of refactoring is a work in progress.
  
 ## Data Management
-There are two primary object classes that are responsible for managing data within Phenogrid: **DataLoader **and **DataManager**.
+There are two primary object classes that are responsible for managing data within Phenogrid: **DataLoader** and **DataManager**.
 
-**DataLoader (DL)**
+* **DataLoader (DL)**
 Is responsible for performing all fetching of data from external servers, and the transformation process to internal structures (i.e., associative array objects).
 
-**DataManager (DM)**
+* **DataManager (DM)**
 Data from the DataLoader is injected into the DataManager and this object manages all interaction with the data.   It can request to the DL to provide a refreshed copy of the data. 
 
 **Internal Data Structures**
