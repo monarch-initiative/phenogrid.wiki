@@ -34,11 +34,18 @@ There are three (3) main data structures used within Phenogrid: **source**, **ta
 * _**source**_ - contains all sources (i.e, phenotypes)
  `{id:, label:, IC:, count:, sum:, type:}`
 
+  _accessing data:_  `var o = source[‘HP_23948’]`
+
 * _**target**_ - contains all target data (i.e., disease, gene, genotypes)
  `{id:, label:, species:, taxon:, type:, score:}`
+  
+   _accessing data:_  `var o = target[‘Mus musculus’][‘MGI_006446’])`
 
 * _**cellData**_- contains the transformed owlsims comparison data
  `{source_id:,target_id:,value: (lcs), a_IC:,a_label:,subsumer_label:,subsumer_id:,subsumer_IC:,b_label:,b_id:,b_IC:, species:,type: ‘cell’}`
 
 * _**matrix**_- contains the matching point for source target; this is built dynamically before rendering
  `{source_id:,target_id:,xpos:,ypos:,species:}`
+
+   _accessing data:_ `var o = cellData[‘Mus musculus’][‘HP_23948’][‘MGI_006446’]`
+
