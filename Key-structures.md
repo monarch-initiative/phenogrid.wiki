@@ -2,6 +2,8 @@
 
 This document will describe some key structures in the Phenogrid code, hopefully providing guidance and context for anyone who wants to get involved in the coding.
 
+[see Overview High-level Diagram](https://drive.google.com/file/d/0B2EVX6Q4ooenMHNEYzZXZGVCanc/view?usp=sharing)
+
 ## Key Concepts
 
 Removing specific mentions of Phenotypes and Genotypes is a key goal of ongoing phenogrid refactoring. Eventually, all references to phenotypes and genotypes will be replaced with source and target, respectively:
@@ -46,5 +48,3 @@ There are three (3) main data structures used within Phenogrid: **source**, **ta
 
    _accessing data:_ `var o = cellData[‘Mus musculus’][‘HP_23948’][‘MGI_006446’]`
 
-
-![Phenogrid High-level Diagram](https://drive.google.com/file/d/0B2EVX6Q4ooenMHNEYzZXZGVCanc/view?usp=sharing)
