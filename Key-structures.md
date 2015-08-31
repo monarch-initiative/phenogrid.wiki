@@ -14,9 +14,15 @@ Removing specific mentions of Phenotypes and Genotypes is a key goal of ongoing 
 
 The Phenogrid has two axes that are rendered with labels, scores, etc., and associated with appropriate content for tooltips and other support.  Since the grid can be flipped to exchange the rows and columns, AxisGroup entries contain methods needed to isolate out the various pieces of functionality needed to manage the grids. 
 
-When data is loaded into Phenogrid, the _createAxisRenderingGroup()_ call creates two objects - the sourceAxis and the targetAxis. These are assigned to the variables _self.state.xAxisRender_ and _self.state.yAxisRender_ for x and y axes, respectively, and can be switched as needed to reorient. 
+When data is loaded into Phenogrid, the _createAxisRenderingGroup()_ call creates two objects - the sourceAxis and the targetAxis. These are assigned to the variables _self.state.xAxisRender_ and _self.state.yAxisRender_ for x and y axes, respectively, and can be switched as needed to reorient. There are 3 key variables used within AxisRenders:
 
-This particular piece of refactoring is a work in progress.
+* **items** - contains the list of item to use for rendering on the axis; it's content will vary by the inverted axis flag;  see _Internal Data Structures_ below
+
+the following variables are used by most functions to determine the range of the rendered portion of the axis items.
+  
+* **renderStartPos** - render starting position
+* **renderEndPos** - render end position
+
  
 ## Data Management
 There are two primary object classes that are responsible for managing data within Phenogrid: **DataLoader** and **DataManager**.
