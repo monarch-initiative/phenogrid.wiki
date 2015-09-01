@@ -16,7 +16,7 @@ The Phenogrid has two axes that are rendered with labels, scores, etc., and asso
 
 When data is loaded into Phenogrid, the _createAxisRenderingGroup()_ call creates two objects - the sourceAxis and the targetAxis. These are assigned to the variables _self.state.xAxisRender_ and _self.state.yAxisRender_ for x and y axes, respectively, and can be switched as needed to reorient. There are 3 key variables used within AxisRenders:
 
-* **items** - contains the list of item to use for rendering on the axis; it's content will vary by the inverted axis flag;  see _Internal Data Structures_ below
+* **items** - contains the list of item to use for rendering on the axis; it's content will vary depending on the inverted axis flag;  see _Internal Data Structures_ below
 
 the following variables are used by most functions to determine the range of the rendered portion of the axis items.
   
